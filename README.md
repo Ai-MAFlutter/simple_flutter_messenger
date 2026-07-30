@@ -112,9 +112,3 @@ https://github.com/Ai-MAFlutter
 ## ⭐ Support
 
 If you found this project helpful, please consider giving it a **⭐ Star** on GitHub. Contributions, suggestions, and feedback are always welcome!
-
----
-
-## 📄 License
-
-This project is open-source and available under the **MIT License**.
